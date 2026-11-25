@@ -1,0 +1,12 @@
+# generated / large media (see assets/README.md)
+build/
+review/
+exports/*.mp4
+exports/stems/
+assets/footage/*
+assets/music/*
+assets/fonts/*
+assets/vo/*.wav
+assets/vo/*.mp3
+project/Hormozi_Comeback_Premiere.xml
+__pycache__/

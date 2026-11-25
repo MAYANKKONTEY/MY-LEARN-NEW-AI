@@ -1,0 +1,7 @@
+# Python 3.11+ ; system packages: ffmpeg (6+), libegl1 (needed by skia-python), fonts-inter
+skia-python>=138
+numpy>=2.0
+scipy>=1.13
+pillow>=10
+faster-whisper>=1.1
+librosa>=0.11
