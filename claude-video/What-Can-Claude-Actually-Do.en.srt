@@ -1,0 +1,339 @@
+1
+00:00:02,550 --> 00:00:03,925
+I asked Claude to turn my
+
+2
+00:00:03,925 --> 00:00:06,025
+Minecraft world into an entire city.
+
+3
+00:00:06,225 --> 00:00:09,178
+A skyscraper over 150 blocks tall.
+
+4
+00:00:09,378 --> 00:00:12,226
+Parks, roads, cars, a stadium.
+
+5
+00:00:12,426 --> 00:00:13,849
+And on the hill behind it,
+
+6
+00:00:13,849 --> 00:00:15,774
+giant white letters: CLAUDE CODE.
+
+7
+00:00:15,974 --> 00:00:17,000
+Hollywood style.
+
+8
+00:00:17,200 --> 00:00:19,084
+It didn't just give me ideas.
+
+9
+00:00:19,284 --> 00:00:20,897
+It wrote the code, started real
+
+10
+00:00:20,897 --> 00:00:22,615
+Minecraft servers to test it, and
+
+11
+00:00:22,615 --> 00:00:23,723
+handed me one file.
+
+12
+00:00:23,923 --> 00:00:25,048
+One command, and the
+
+13
+00:00:25,048 --> 00:00:26,574
+whole city builds itself.
+
+14
+00:00:26,774 --> 00:00:29,251
+So today: what can Claude actually do?
+
+15
+00:00:29,451 --> 00:00:30,117
+Let's go!
+
+16
+00:00:31,817 --> 00:00:34,085
+Number one: it builds real things.
+
+17
+00:00:34,285 --> 00:00:35,461
+This is Claude Code.
+
+18
+00:00:35,661 --> 00:00:37,291
+You describe what you want in
+
+19
+00:00:37,291 --> 00:00:39,032
+plain English, and it plans the
+
+20
+00:00:39,032 --> 00:00:40,774
+work, writes the code, runs it,
+
+21
+00:00:40,774 --> 00:00:42,411
+and fixes its own mistakes.
+
+22
+00:00:42,611 --> 00:00:44,762
+For my city, it generated over 6,000
+
+23
+00:00:44,762 --> 00:00:47,750
+Minecraft commands, tested them on three different
+
+24
+00:00:47,750 --> 00:00:50,379
+game versions, and checked 120 random blocks
+
+25
+00:00:50,379 --> 00:00:52,231
+to make sure each one landed in
+
+26
+00:00:52,231 --> 00:00:53,307
+the right place.
+
+27
+00:00:53,507 --> 00:00:55,044
+All 120 did.
+
+28
+00:00:56,744 --> 00:00:58,489
+Number two: it writes.
+
+29
+00:00:58,689 --> 00:01:00,777
+Emails, essays, captions, cover
+
+30
+00:01:00,777 --> 00:01:02,850
+letters, and YouTube scripts.
+
+31
+00:01:03,050 --> 00:01:03,957
+In fact, the script
+
+32
+00:01:03,957 --> 00:01:05,271
+you're hearing right now?
+
+33
+00:01:05,471 --> 00:01:06,439
+Claude wrote it.
+
+34
+00:01:06,639 --> 00:01:07,908
+Give it your notes, and it
+
+35
+00:01:07,908 --> 00:01:09,325
+can match your style, or make
+
+36
+00:01:09,325 --> 00:01:11,008
+it shorter, funnier, or simpler.
+
+37
+00:01:12,708 --> 00:01:14,127
+Number three: it makes things
+
+38
+00:01:14,127 --> 00:01:15,324
+you can see and click.
+
+39
+00:01:15,524 --> 00:01:17,430
+Ask for a study planner, a quiz,
+
+40
+00:01:17,430 --> 00:01:19,336
+a dashboard, or a tiny game, and
+
+41
+00:01:19,336 --> 00:01:21,480
+Claude builds a working web page you
+
+42
+00:01:21,480 --> 00:01:23,446
+can open and share with a link.
+
+43
+00:01:23,646 --> 00:01:25,172
+It even made a 3D preview of
+
+44
+00:01:25,172 --> 00:01:27,145
+my city before I opened Minecraft.
+
+45
+00:01:28,845 --> 00:01:29,872
+Number four: it reads
+
+46
+00:01:29,872 --> 00:01:30,823
+what you give it.
+
+47
+00:01:31,023 --> 00:01:33,397
+Drop in a long PDF, a spreadsheet,
+
+48
+00:01:33,397 --> 00:01:35,612
+or a screenshot, and just ask.
+
+49
+00:01:35,812 --> 00:01:37,302
+Summarize this chapter.
+
+50
+00:01:37,502 --> 00:01:38,900
+Find the bug in my code.
+
+51
+00:01:39,100 --> 00:01:40,810
+What does this chart actually say?
+
+52
+00:01:42,510 --> 00:01:44,279
+Number five: it researches.
+
+53
+00:01:44,479 --> 00:01:46,269
+Claude can search the web, read
+
+54
+00:01:46,269 --> 00:01:47,944
+the pages, and show you where
+
+55
+00:01:47,944 --> 00:01:49,219
+each fact came from.
+
+56
+00:01:49,419 --> 00:01:50,940
+When it needed the exact data
+
+57
+00:01:50,940 --> 00:01:52,774
+pack rules for the newest Minecraft
+
+58
+00:01:52,774 --> 00:01:54,295
+version, it looked them up on
+
+59
+00:01:54,295 --> 00:01:56,459
+the Minecraft Wiki instead of guessing.
+
+60
+00:01:58,159 --> 00:02:00,253
+Number six: it works with your apps.
+
+61
+00:02:00,453 --> 00:02:03,753
+Connect Gmail, Google Calendar, Drive, Notion,
+
+62
+00:02:03,753 --> 00:02:05,833
+or Slack, and Claude can find
+
+63
+00:02:05,833 --> 00:02:08,057
+that one email, plan your week,
+
+64
+00:02:08,057 --> 00:02:09,396
+or draft a reply.
+
+65
+00:02:09,596 --> 00:02:10,846
+And you stay in control of
+
+66
+00:02:10,846 --> 00:02:12,120
+what it's allowed to do.
+
+67
+00:02:13,819 --> 00:02:15,162
+Number seven: it can
+
+68
+00:02:15,162 --> 00:02:16,760
+direct other AI tools.
+
+69
+00:02:16,960 --> 00:02:17,777
+This voice?
+
+70
+00:02:17,977 --> 00:02:18,724
+It's AI.
+
+71
+00:02:18,924 --> 00:02:20,613
+Claude wrote the words and ran
+
+72
+00:02:20,613 --> 00:02:22,527
+a free, open-source voice model to
+
+73
+00:02:22,527 --> 00:02:23,885
+turn them into speech.
+
+74
+00:02:24,085 --> 00:02:26,027
+Then it put this whole video together:
+
+75
+00:02:26,027 --> 00:02:28,396
+the animations, the captions, and the music.
+
+76
+00:02:30,096 --> 00:02:31,783
+Now, Claude isn't magic.
+
+77
+00:02:31,983 --> 00:02:33,831
+It can make mistakes, so double-check
+
+78
+00:02:33,831 --> 00:02:35,779
+anything important, just like you would
+
+79
+00:02:35,779 --> 00:02:36,898
+with a smart friend.
+
+80
+00:02:37,098 --> 00:02:38,527
+But if you can explain what you
+
+81
+00:02:38,527 --> 00:02:40,260
+want, Claude can help you build it.
+
+82
+00:02:40,460 --> 00:02:41,668
+So, what should I ask
+
+83
+00:02:41,668 --> 00:02:42,995
+Claude to build next?
+
+84
+00:02:43,195 --> 00:02:44,512
+Tell me in the comments, and
+
+85
+00:02:44,512 --> 00:02:46,090
+subscribe so you don't miss it!

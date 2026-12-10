@@ -1,0 +1,97 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Claude Code City preview</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #9cc8ef; overflow: hidden; font-family: system-ui, sans-serif; }
+  canvas { display: block; }
+  #tag { position: fixed; left: 16px; bottom: 14px; color: #fff; font-size: 14px; text-shadow: 0 1px 3px #000a; }
+</style>
+</head>
+<body>
+<div id="tag"></div>
+<script src="three.min.js"></script>
+<script src="voxels.js"></script>
+<script>
+const params = new URLSearchParams(location.search);
+const night = params.get('mode') === 'night';
+const viewName = params.get('view') || 'aerial';
+const V = window.VOX;
+
+function b64(s, Type) {
+  const bin = atob(s); const buf = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+  return new Type(buf.buffer);
+}
+const pos = b64(V.pos, Int16Array);
+const ids = b64(V.ids, Uint8Array);
+const n = ids.length;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(window.devicePixelRatio || 1);
+renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const sky = night ? 0x0b1026 : 0x9cc8ef;
+scene.background = new THREE.Color(sky);
+scene.fog = new THREE.Fog(sky, 220, 520);
+
+scene.add(new THREE.HemisphereLight(night ? 0x4a5a90 : 0xdfefff, night ? 0x101018 : 0x5f7040, night ? 0.35 : 0.75));
+const sun = new THREE.DirectionalLight(night ? 0x8090c0 : 0xfff2dd, night ? 0.25 : 0.8);
+sun.position.set(-0.6, 1.0, 0.45);
+scene.add(sun);
+
+const box = new THREE.BoxGeometry(1, 1, 1);
+const groups = { solid: [], glow: [], glass: [], thin: [] };
+for (let i = 0; i < n; i++) {
+  const id = ids[i];
+  const k = i >= V.nOpaque ? (V.glow[id] && night ? 'glow' : 'glass') : (V.thin[id] ? 'thin' : V.glow[id] ? 'glow' : 'solid');
+  groups[k].push(i);
+}
+const mats = {
+  solid: new THREE.MeshLambertMaterial(),
+  thin: new THREE.MeshLambertMaterial(),
+  glow: night ? new THREE.MeshBasicMaterial() : new THREE.MeshLambertMaterial(),
+  glass: new THREE.MeshLambertMaterial({ transparent: true, opacity: night ? 0.55 : 0.6, depthWrite: false }),
+};
+const m4 = new THREE.Matrix4();
+const col = new THREE.Color();
+for (const k of Object.keys(groups)) {
+  const list = groups[k];
+  if (!list.length) continue;
+  const mesh = new THREE.InstancedMesh(box, mats[k], list.length);
+  list.forEach((i, j) => {
+    m4.makeTranslation(pos[3 * i] + 0.5, pos[3 * i + 1] + 0.5, pos[3 * i + 2] + 0.5);
+    if (k === 'thin') m4.multiply(new THREE.Matrix4().makeScale(0.28, 1, 0.28));
+    mesh.setMatrixAt(j, m4);
+    col.set(V.palette[ids[i]]);
+    if (night && k === 'glass') col.multiplyScalar(V.names[ids[i]] === 'water' ? 0.4 : 1.6);
+    if (night && k === 'glow') col.multiplyScalar(1.15);
+    mesh.setColorAt(j, col);
+  });
+  if (k === 'glass') mesh.renderOrder = 2;
+  scene.add(mesh);
+}
+
+const camera = new THREE.PerspectiveCamera(Number(params.get('fov') || 60), innerWidth / innerHeight, 0.5, 1500);
+const shots = {
+  aerial: [[-150, 150, 150], [0, 35, -25]],
+  front: [[0, 70, 190], [0, 55, -40]],
+  sign: [[0.5, 16.6, -10.5], [0, 30, -86]],
+  deck: [[-94.5, 87, -9.5], [-13, 35, -67]],
+  skywalk: [[0.5, 150, -6], [0, 25, -86]],
+  street: [[30, 3, 62], [0, 60, -10]],
+};
+for (const [name, v] of Object.entries(V.views)) {
+  if (!shots[name]) shots[name] = [[v[0][0], v[0][1] + 1.62, v[0][2]], v[1]];
+}
+const shot = shots[viewName] || shots.aerial;
+camera.position.set(...shot[0]);
+camera.lookAt(new THREE.Vector3(...shot[1]));
+document.getElementById('tag').textContent = params.get('label') || '';
+renderer.render(scene, camera);
+window.READY = true;
+</script>
+</body>
+</html>
